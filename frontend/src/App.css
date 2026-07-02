@@ -1,0 +1,94 @@
+.app-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 200px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.file-upload {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-upload button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.file-upload button:disabled {
+  background: #93b4f5;
+  cursor: not-allowed;
+}
+
+.file-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.file-table th,
+.file-table td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.file-table th {
+  background: #f8f9fa;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #555;
+}
+
+.delete-btn {
+  background: #fff;
+  color: #e53935;
+  border: 1px solid #e53935;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  text-align: center;
+  color: #888;
+  margin-top: 40px;
+}
+
+.error-text {
+  color: #e53935;
+  font-size: 0.9rem;
+}
